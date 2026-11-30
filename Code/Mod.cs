@@ -24,6 +24,7 @@ namespace RoundaboutMarker
             _settings.RegisterKeyBindings();
             _settings.RegisterInOptionsUI();
             GameManager.instance.localizationManager.AddSource("en-US", new RoundaboutMarkerLocaleEN(_settings));
+            GameManager.instance.localizationManager.AddSource("zh-HANS", new RoundaboutMarkerLocaleZH(_settings));
             Colossal.IO.AssetDatabase.AssetDatabase.global.LoadSettings(RoundaboutMarkerSettings.SettingsAssetName, _settings, new RoundaboutMarkerSettings(this, asDefault: true));
             updateSystem.UpdateAt<RoundaboutFlagSystem>(SystemUpdatePhase.Modification4B);
             updateSystem.UpdateBefore<RoundaboutFlagSystem, LaneOverlapSystem>(SystemUpdatePhase.Modification4B);
